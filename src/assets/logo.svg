@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#43be52" />
+      <stop offset="100%" stop-color="#00FF00" />
+    </linearGradient>
+  </defs>
+  
+  {/* Abstract minimalist stylized slash + pixel mark */}
+  <path d="M40 90 L80 30" stroke="url(#brandGrad)" stroke-width="12" stroke-linecap="round" />
+  <rect x="74" y="22" width="14" height="14" fill="#00FF00" rx="3" />
+  
+  {/* High-fidelity lowercase typography path */}
+  <text x="115" y="76" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-weight="800" font-size="48" letter-spacing="-0.04em" fill="#000000">
+    rogue<tspan fill="url(#brandGrad)">/</tspan><tspan fill="url(#brandGrad)">pixxel</tspan>
+  </text>
+</svg>
